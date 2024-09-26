@@ -48,6 +48,11 @@ Copy (or type) the destination path for Corundum. Make sure you're in a director
 
 Once installation is complete, you'll find a new folder containing Corundum in the destination path you specified. Then run `main.bat` as administrator.
 
+### Downgrade
+
+Corundum offer a downgrade option, which allows users to upgrade from less recent versions. For example, if you have version `1.1.0-stable`, you can download version `1.0.0-stable` and run the installer, as if you were upgrading.\
+Note: this also works with alpha and beta (non-stable) versions.
+
 ### Uninstall
 
 Run the Corundum installer. If the program suggests an installation, Corundum cannot be found or is not installed. If no Corundum items are available in the start menu, this is probably a simple portable installation, in which case you can directly delete the folder containing Corundum. Follow the on-screen instructions until you hear Corundum has been completely uninstalled.
